@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "changelog": [
+    {
+      "version": "1.2.0",
+      "code": 317,
+      "date": "2026-12-30",
+      "new": {
+        "pl": [
+          "Nowa ścieżka nauki",
+          "Nowe zadanie: łączenie w pary",
+          "Krótkie powtórki po lekcjach",
+          "Samouczek w lekcjach",
+          "Odświeżony wygląd lekcji"
+        ],
+        "en": [
+          "New learning path",
+          "New task: match the pairs",
+          "Short reviews after lessons",
+          "Tutorial in lessons",
+          "Refreshed lesson design"
+        ]
+      },
+      "fixed": {
+        "pl": [
+          "Poprawiono wymowę liter i słów",
+          "Poprawiono animacje",
+          "Poprawiono zapis postępów"
+        ],
+        "en": [
+          "Fixed letter and word readings",
+          "Fixed animations",
+          "Fixed saving progress"
+        ]
+      }
+    },
+    {
+      "version": "1.1.0",
+      "code": 247,
+      "date": "2026-12-22",
+      "fixed": {
+        "pl": [
+          "Poprawiono działanie reklam",
+          "Zmieniono układ listy lekcji",
+          "Poprawiono przewijanie w ustawieniach",
+          "Poprawiono czcionkę w przykładowych słowach"
+        ],
+        "en": [
+          "Fixed ads",
+          "Changed the lesson list layout",
+          "Fixed scrolling in settings",
+          "Fixed the font in example words"
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
+      "code": 1,
+      "note": {
+        "pl": "pierwsza wersja dla testerów",
+        "en": "first version for testers"
+      },
+      "new": {
+        "pl": [
+          "7 alfabetów cyrylicy i kurs łączony",
+          "Litery i słowa z nagraniami wymowy",
+          "Odznaki, ligi i seria dni",
+          "Google Play Games i zapis w chmurze",
+          "Aplikacja po polsku i po angielsku"
+        ],
+        "en": [
+          "7 Cyrillic alphabets and a mixed course",
+          "Letters and words with recordings",
+          "Badges, leagues and a day streak",
+          "Google Play Games and cloud save",
+          "The app in Polish and English"
+        ]
+      },
+      "fixed": {
+        "pl": [
+          "Duża czcionka nie ucina tekstu",
+          "Każda litera raz w zakładce Litery"
+        ],
+        "en": [
+          "Large fonts no longer cut text",
+          "Each letter once on the Letters tab"
+        ]
+      }
+    }
+  ],
+  "announcements": [
+    {
+      "id": "beta-test-2026-12-28",
+      "type": "info",
+      "enabled": true,
+      "title": {
+        "pl": "Próbne ogłoszenie",
+        "en": "Test announcement"
+      },
+      "subtitle": {
+        "pl": "Tylko dla wersji Beta",
+        "en": "Beta version only"
+      },
+      "body": {
+        "pl": "To jest próbne ogłoszenie wersji Beta.\nNie dotyczy prawdziwej awarii ani nowości.\nSprawdza, czy długa treść się przewija.\nNagłówek z ikoną i tytułem ma zostać na górze.\nPrzyciski na dole mają być zawsze widoczne.\nPrzewija się tylko ten tekst w środku.\nPasek przewijania powinien być widoczny.\nNa dole treść powinna łagodnie zanikać.\nPrzycisk z linkiem otwiera przeglądarkę.\nZaznacz \"Nie wyświetlaj ponownie\", aby je ukryć.\nBez zaznaczenia wróci najwcześniej jutro.\nKlawisz Wstecz też zamyka to okienko.\nKoniec próbnego tekstu. Dziękujemy za test!",
+        "en": "This is a test announcement of the Beta version.\nIt is not about a real outage or a new feature.\nIt checks that a long text can be scrolled.\nThe header with the icon and title stays on top.\nThe buttons at the bottom are always visible.\nOnly this text in the middle scrolls.\nA scroll bar should be visible.\nThe text should fade out softly at the bottom.\nThe link button opens your browser.\nTick \"Don't show again\" to hide it for good.\nIf you don't, it returns tomorrow at the earliest.\nThe Back key closes this window too.\nEnd of the test text. Thank you for testing!"
+      },
+      "button": {
+        "label": {
+          "pl": "Dowiedz się więcej",
+          "en": "Learn more"
+        },
+        "url": "https://evoquest-apps.github.io/cyrliq/"
+      },
+      "from": "2026-12-28",
+      "to": "2027-03-31",
+      "min_code": 0,
+      "max_code": 0
+    }
+  ]
+}
