@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "changelog": [
+    {
+      "version": "1.2.0",
+      "code": 317,
+      "date": "2026-12-30",
+      "new": {
+        "pl": [
+          "Nowa ścieżka nauki",
+          "Nowe zadanie: łączenie w pary",
+          "Krótkie powtórki po lekcjach",
+          "Samouczek w lekcjach",
+          "Odświeżony wygląd lekcji"
+        ],
+        "en": [
+          "New learning path",
+          "New task: match the pairs",
+          "Short reviews after lessons",
+          "Tutorial in lessons",
+          "Refreshed lesson design"
+        ]
+      },
+      "fixed": {
+        "pl": [
+          "Poprawiono wymowę liter i słów",
+          "Poprawiono animacje",
+          "Poprawiono zapis postępów"
+        ],
+        "en": [
+          "Fixed letter and word readings",
+          "Fixed animations",
+          "Fixed saving progress"
+        ]
+      }
+    },
+    {
+      "version": "1.1.0",
+      "code": 247,
+      "date": "2026-12-22",
+      "fixed": {
+        "pl": [
+          "Poprawiono działanie reklam",
+          "Zmieniono układ listy lekcji",
+          "Poprawiono przewijanie w ustawieniach",
+          "Poprawiono czcionkę w przykładowych słowach"
+        ],
+        "en": [
+          "Fixed ads",
+          "Changed the lesson list layout",
+          "Fixed scrolling in settings",
+          "Fixed the font in example words"
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
+      "code": 1,
+      "note": {
+        "pl": "pierwsza wersja dla testerów",
+        "en": "first version for testers"
+      },
+      "new": {
+        "pl": [
+          "7 alfabetów cyrylicy i kurs łączony",
+          "Litery i słowa z nagraniami wymowy",
+          "Odznaki, ligi i seria dni",
+          "Google Play Games i zapis w chmurze",
+          "Aplikacja po polsku i po angielsku"
+        ],
+        "en": [
+          "7 Cyrillic alphabets and a mixed course",
+          "Letters and words with recordings",
+          "Badges, leagues and a day streak",
+          "Google Play Games and cloud save",
+          "The app in Polish and English"
+        ]
+      },
+      "fixed": {
+        "pl": [
+          "Duża czcionka nie ucina tekstu",
+          "Każda litera raz w zakładce Litery"
+        ],
+        "en": [
+          "Large fonts no longer cut text",
+          "Each letter once on the Letters tab"
+        ]
+      }
+    }
+  ],
+  "announcements": []
+}
