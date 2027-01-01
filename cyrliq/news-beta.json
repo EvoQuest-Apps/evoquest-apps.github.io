@@ -90,7 +90,7 @@
   ],
   "announcements": [
     {
-      "id": "beta-test-2026-12-28",
+      "id": "beta-test-2027-01-01",
       "type": "info",
       "enabled": true,
       "title": {
@@ -102,17 +102,10 @@
         "en": "Beta version only"
       },
       "body": {
-        "pl": "To jest próbne ogłoszenie wersji Beta.\nNie dotyczy prawdziwej awarii ani nowości.\nSprawdza, czy długa treść się przewija.\nNagłówek z ikoną i tytułem ma zostać na górze.\nPrzyciski na dole mają być zawsze widoczne.\nPrzewija się tylko ten tekst w środku.\nPasek przewijania powinien być widoczny.\nNa dole treść powinna łagodnie zanikać.\nPrzycisk z linkiem otwiera przeglądarkę.\nZaznacz \"Nie wyświetlaj ponownie\", aby je ukryć.\nBez zaznaczenia wróci najwcześniej jutro.\nKlawisz Wstecz też zamyka to okienko.\nKoniec próbnego tekstu. Dziękujemy za test!",
-        "en": "This is a test announcement of the Beta version.\nIt is not about a real outage or a new feature.\nIt checks that a long text can be scrolled.\nThe header with the icon and title stays on top.\nThe buttons at the bottom are always visible.\nOnly this text in the middle scrolls.\nA scroll bar should be visible.\nThe text should fade out softly at the bottom.\nThe link button opens your browser.\nTick \"Don't show again\" to hide it for good.\nIf you don't, it returns tomorrow at the earliest.\nThe Back key closes this window too.\nEnd of the test text. Thank you for testing!"
+        "pl": "To jest drugie próbne ogłoszenie wersji Beta.\nNie dotyczy prawdziwej awarii ani nowości.\nTym razem nie ma przycisku z linkiem.\nNa dole jest tylko przycisk Zamknij.\nDziękujemy za test!",
+        "en": "This is the second test announcement of the Beta version.\nIt is not about a real outage or a new feature.\nThis time there is no link button.\nThere is only the Close button at the bottom.\nThank you for testing!"
       },
-      "button": {
-        "label": {
-          "pl": "Dowiedz się więcej",
-          "en": "Learn more"
-        },
-        "url": "https://evoquest-apps.github.io/cyrliq/"
-      },
-      "from": "2026-12-28",
+      "from": "2027-01-01",
       "to": "2027-03-31",
       "min_code": 0,
       "max_code": 0
